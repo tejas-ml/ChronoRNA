@@ -1,5 +1,9 @@
 # ChronoRNA
 
+**Start here:** Download [ChronoRNA_Reviewed_Code.zip](./ChronoRNA_Reviewed_Code.zip), extract it, and open the extracted folder before running the commands below. The archive contains the complete checked source tree, tests, and instructions.
+
+**Preprint:** [ResearchGate](https://www.researchgate.net/publication/418729289_When_do_external_RNA_kinetics_improve_compartment-level_forecasting_A_retrospective_benchmark_of_pulse-chase_and_fractionation_data).
+
 ChronoRNA forecasts population-average labeled RNA abundance in the nuclear
 and cytoplasmic compartments from early pulse–chase measurements. It does
 not track individual cells or molecules, infer transport causally, or forecast
